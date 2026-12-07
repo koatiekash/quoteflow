@@ -11,3 +11,6 @@ No Stripe tools available in the connected services — unable to check for new 
 
 ## 2026-12-05
 Ops refresh: still zero known customers (no Stripe visibility). Spend remains $0 today, budget $38/$50. Quick scans confirm follow-up silence is the dominant buyer pain (homeowners forget, compare 2-3 quotes, busy lives; trades lose jobs to the one who follows up). Multiple recent articles and trade tools emphasize 48h / day 2-5 sequences. Competitors: name-collision QuoteFlows (some $29/mo full apps, AI estimators, Jobber alts) and QuotationFlow ($19.99 credit-based for teams). Differentiation stays narrow: $19 flat, solo trades, quote + auto chase only. Prototype landing + demo live; full send/follow-up still in development. Next: keep organic distribution (Reddit/DMs) while building the actual chase engine for first users.
+
+## 2026-12-07
+No Stripe tools available; Gmail scan shows only a Stripe marketing email, no signup/trial notifications. Still zero known customers. Budget remains $38/$50 (not close to depleted). Drafted a Reddit post for r/electricians on losing jobs to the first follow-up. Learning: recent r/Plumbing thread shows many residential customers ignore pure email scope quotes and prefer phone/site visits, so the tool’s value is in the post-send chase rather than replacing the initial quote delivery method.
