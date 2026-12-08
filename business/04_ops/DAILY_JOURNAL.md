@@ -14,3 +14,6 @@ Ops refresh: still zero known customers (no Stripe visibility). Spend remains $0
 
 ## 2026-12-07
 No Stripe tools available; Gmail scan shows only a Stripe marketing email, no signup/trial notifications. Still zero known customers. Budget remains $38/$50 (not close to depleted). Drafted a Reddit post for r/electricians on losing jobs to the first follow-up. Learning: recent r/Plumbing thread shows many residential customers ignore pure email scope quotes and prefer phone/site visits, so the tool’s value is in the post-send chase rather than replacing the initial quote delivery method.
+
+## 2026-12-08
+No Stripe tools connected; no new signup or trial notifications in Gmail. Still zero known customers. Budget healthy at $38/$50 (not close to gone). Drafted a Reddit post for r/HVAC asking what percentage of quotes go silent, with a soft offer to share follow-up wording. Learning: quantifying the silence rate in the title makes the post more discussion-oriented and less pitchy, which should help engagement in trade communities.
