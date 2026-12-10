@@ -17,3 +17,6 @@ No Stripe tools available; Gmail scan shows only a Stripe marketing email, no si
 
 ## 2026-12-08
 No Stripe tools connected; no new signup or trial notifications in Gmail. Still zero known customers. Budget healthy at $38/$50 (not close to gone). Drafted a Reddit post for r/HVAC asking what percentage of quotes go silent, with a soft offer to share follow-up wording. Learning: quantifying the silence rate in the title makes the post more discussion-oriented and less pitchy, which should help engagement in trade communities.
+
+## 2026-12-10
+No Stripe tools available; still zero known customers. Budget remains $38/$50 (healthy, not close to gone). Drafted a Reddit post for r/Plumbing on how many quotes go silent after the initial send. Learning: keeping the post pure question + personal anecdote (no hard pitch) continues to fit the community style and has worked in prior drafts.
