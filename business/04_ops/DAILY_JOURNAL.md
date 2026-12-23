@@ -23,3 +23,6 @@ No Stripe tools available; still zero known customers. Budget remains $38/$50 (h
 
 ## 2026-12-14
 No Stripe tools available; Gmail shows only Stripe marketing emails and unrelated receipts — still zero known customers. Budget remains $38/$50 (healthy, not close to gone). Drafted a Reddit post for r/electricians asking what % of quotes go silent, with a soft 48-hour follow-up example. Learning: pairing a specific recovery anecdote with open questions continues to keep the post discussion-first and non-pitchy, matching what has worked in prior trade-subreddit drafts.
+
+## 2026-12-23
+No Stripe tools available; Gmail shows only Stripe marketing emails (invoice how-tos, Discord invite) — still zero known customers or trials. Budget remains $38/$50 (healthy, not close to gone). Drafted a Reddit post for r/Plumbing on how many quotes go completely silent, with 48h follow-up example. Learning: the core pain of losing jobs to the first follow-up remains consistent across recent community discussions; keeping posts question-led with a concrete recovery anecdote continues to match the working format.
