@@ -13,3 +13,4 @@ Date | Description | Amount | Remaining
 2026-12-08 | Daily ops - no spend | $0.00 | $38.00
 2026-12-10 | Daily ops - no spend | $0.00 | $38.00
 2026-12-14 | Daily ops - no spend | $0.00 | $38.00
+2026-12-23 | Daily ops - no spend | $0.00 | $38.00
